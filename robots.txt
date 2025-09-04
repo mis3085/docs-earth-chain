@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.earth-chain.com/sitemap.xml
